@@ -1,6 +1,6 @@
 # Homebrew formula template.
 #
-# `0.19.0` and the `@SHA256_*@` placeholders are substituted by
+# `0.20.0` and the `@SHA256_*@` placeholders are substituted by
 # .github/workflows/homebrew.yaml from the published release assets, and the
 # result is pushed to noirbizarre/homebrew-tap as Formula/git-tpl.rb.
 #
@@ -9,7 +9,7 @@
 class GitTpl < Formula
   desc "Git-native project templates"
   homepage "https://noirbizarre.github.io/git-tpl/"
-  version "0.19.0"
+  version "0.20.0"
   license "MIT"
 
   # Prebuilt binaries from the GitHub release rather than a source build:
@@ -20,11 +20,11 @@ class GitTpl < Formula
   on_macos do
     on_arm do
       url "https://github.com/noirbizarre/git-tpl/releases/download/#{version}/git-tpl_#{version}_darwin-arm64.tar.gz"
-      sha256 "8dc676b9c2aa148f63b7c13d5fe457ee724135f04dc4edd057534f667e5806a3"
+      sha256 "dd171b91096cd5b5d277ec38c42fb73710ca716e7985e92ff91be75e9c2d59d9"
     end
     on_intel do
       url "https://github.com/noirbizarre/git-tpl/releases/download/#{version}/git-tpl_#{version}_darwin-amd64.tar.gz"
-      sha256 "bc2a609d58f3ab7cd758591982ee7ebc6a689c35bf04fe227b0b72060fcac4d2"
+      sha256 "2cea2ab21ca74864d6552c701c75e0958c2a6b0cf333e59824ebb0e3c1436833"
     end
   end
 
@@ -35,7 +35,7 @@ class GitTpl < Formula
   on_linux do
     on_intel do
       url "https://github.com/noirbizarre/git-tpl/releases/download/#{version}/git-tpl_#{version}_linux-amd64-musl.tar.gz"
-      sha256 "2f0079603ef3d4e493a129dfb6fbe86b5fb968005aded0af74c5d4082c2347f1"
+      sha256 "795d25d32c13581e7b4d73ffaed38801dcbd28517d624b0d383d2ee86f60f206"
     end
   end
 
