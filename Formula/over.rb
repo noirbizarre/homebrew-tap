@@ -1,12 +1,12 @@
 # Homebrew formula template.
 #
-# `0.15.0` and the `@SHA256_*@` placeholders are substituted by
+# `0.15.1` and the `@SHA256_*@` placeholders are substituted by
 # .github/workflows/homebrew.yaml from the published release assets, and the
 # result is pushed to noirbizarre/homebrew-tap as Formula/over.rb.
 class Over < Formula
   desc "A git-based file overlay manager (dotfiles as overlays)"
   homepage "https://noirbizarre.github.io/over/"
-  version "0.15.0"
+  version "0.15.1"
   license "MIT"
 
   # Prebuilt binaries from the GitHub release rather than a source build:
@@ -15,11 +15,11 @@ class Over < Formula
   on_macos do
     on_arm do
       url "https://github.com/noirbizarre/over/releases/download/#{version}/over_#{version}_darwin-arm64.tar.gz"
-      sha256 "7b7f2208870824258523a66f920c47f4afae05f28264721f8339a6738536d408"
+      sha256 "43259c63e68a864fd63cd57e949922d23376ef575f603291d998d8a0b439326a"
     end
     on_intel do
       url "https://github.com/noirbizarre/over/releases/download/#{version}/over_#{version}_darwin-amd64.tar.gz"
-      sha256 "08b448b97f6cb0984d79cb69517386c7c1b07ee8c6532f1dbf0c9b0e337baf51"
+      sha256 "40c95bb554d46cd24aec03df9924b391a2465a194000f01c196f7a30d9adcf90"
     end
   end
 
@@ -31,7 +31,7 @@ class Over < Formula
   on_linux do
     on_intel do
       url "https://github.com/noirbizarre/over/releases/download/#{version}/over_#{version}_linux-amd64-musl.tar.gz"
-      sha256 "30dfcf80d9a52cbd9d6200d2b557f0d779859160ee1d63073c131d30245e3f6f"
+      sha256 "0915c916e4bd3f305707a62e17907128a31cd8f37128e2dfd2268ab924f17388"
     end
   end
 
