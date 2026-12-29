@@ -1,12 +1,12 @@
 # Homebrew formula template.
 #
-# `0.5.0` and the `@SHA256_*@` placeholders are substituted by
+# `0.5.1` and the `@SHA256_*@` placeholders are substituted by
 # .github/workflows/homebrew.yaml from the published release assets, and the
 # result is pushed to noirbizarre/homebrew-tap as Formula/choisir.rb.
 class Choisir < Formula
   desc "A toolkit for interactive terminal choices, built on Dialoguer."
   homepage "https://github.com/noirbizarre/choisir"
-  version "0.5.0"
+  version "0.5.1"
   license "MIT"
 
   # The release archive, not the raw executable: it carries the man pages and
@@ -17,11 +17,11 @@ class Choisir < Formula
   on_macos do
     on_arm do
       url "https://github.com/noirbizarre/choisir/releases/download/#{version}/choisir_#{version}_darwin-arm64.tar.gz"
-      sha256 "a566cf233328b83339c0587f140fe9a85b0a7319507dfa06aa1611cb9256884e"
+      sha256 "c453c3a13eccd45282294f24181c9a4915f38d35f292f10dc71201b5f6e5c9bb"
     end
     on_intel do
       url "https://github.com/noirbizarre/choisir/releases/download/#{version}/choisir_#{version}_darwin-amd64.tar.gz"
-      sha256 "77b5b6cfe0993ed47ea9c5428262fc2cb92371c85acd3a6d6c83cdd5b10e994f"
+      sha256 "56541cee21f8b85f6abf84ad40cb17fabfe4adfed58aeefc92cbc6b3a3983c10"
     end
   end
 
@@ -30,11 +30,11 @@ class Choisir < Formula
   on_linux do
     on_intel do
       url "https://github.com/noirbizarre/choisir/releases/download/#{version}/choisir_#{version}_linux-amd64-musl.tar.gz"
-      sha256 "1420d15fd9bf05893fefa8f6df889ea3b9b73304e6c17b57b30e75067c9d6bf3"
+      sha256 "a1511dc73de4f0fb2e3f1028d9ebaf644f569b4ebdbc536f0e99f67fb839938d"
     end
     on_arm do
       url "https://github.com/noirbizarre/choisir/releases/download/#{version}/choisir_#{version}_linux-arm64-musl.tar.gz"
-      sha256 "babc21b071436d366b8207f1666249665a12b137efd4559f645b99792055ceda"
+      sha256 "a46bc09a92d2dc2f8edcea72fe57d9ccc4b726e2edabc1e66e6fbe04413aa38e"
     end
   end
 
