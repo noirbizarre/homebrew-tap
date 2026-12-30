@@ -1,12 +1,12 @@
 # Homebrew formula template.
 #
-# `0.10.1` and the `@SHA256_*@` placeholders are substituted by
+# `0.11.0` and the `@SHA256_*@` placeholders are substituted by
 # .github/workflows/homebrew.yaml from the published release assets, and the
 # result is pushed to noirbizarre/homebrew-tap as Formula/git-wipe.rb.
 class GitWipe < Formula
   desc "Wipe out merged local branches and worktrees"
   homepage "https://github.com/noirbizarre/git-wipe"
-  version "0.10.1"
+  version "0.11.0"
   license "MIT"
 
   # The release archive, not the raw executable: it carries the man pages and
@@ -17,11 +17,11 @@ class GitWipe < Formula
   on_macos do
     on_arm do
       url "https://github.com/noirbizarre/git-wipe/releases/download/#{version}/git-wipe_#{version}_darwin-arm64.tar.gz"
-      sha256 "c0e5f7414824d868d706faf246f4f9b5e2ee163310841b7277e959f911080953"
+      sha256 "29d108b49f49a1f5201e9b6e84482adba26243889eb8c2525c4c77a31f76c65f"
     end
     on_intel do
       url "https://github.com/noirbizarre/git-wipe/releases/download/#{version}/git-wipe_#{version}_darwin-amd64.tar.gz"
-      sha256 "ff1adf99bca5c62ea167fec4d7e62f1e00bbeff2a0d2f2884bbce97f4fd82488"
+      sha256 "289d69f73dc24fbc0f3d4ae955170f95b4b4ece37a94d4f48330ee067d53bdb0"
     end
   end
 
@@ -30,11 +30,11 @@ class GitWipe < Formula
   on_linux do
     on_intel do
       url "https://github.com/noirbizarre/git-wipe/releases/download/#{version}/git-wipe_#{version}_linux-amd64-musl.tar.gz"
-      sha256 "2fcf039a61b7a38413e519302aa8b04cda4ac254ce528559bf4d062fceb47806"
+      sha256 "72b6883b79c10028b22af9ecf9f0a766fba8f7c4bb911292d28c7cbc5fd58d4e"
     end
     on_arm do
       url "https://github.com/noirbizarre/git-wipe/releases/download/#{version}/git-wipe_#{version}_linux-arm64-musl.tar.gz"
-      sha256 "63f83769f02a99a0dad15b9a51b7e8f934461887bcc605f399cb42b7ebd17e3a"
+      sha256 "32b7989a41af546b3d70be2da2815b6a7cc9accb9e7f64e1fb1060a1fe7b8574"
     end
   end
 
